@@ -1,0 +1,27 @@
+--cpu Cortex-M3
+"wsn\startup_stm32f103xb.o"
+"wsn\lora.o"
+"wsn\crc.o"
+"wsn\main.o"
+"wsn\stm32f1xx_it.o"
+"wsn\stm32f1xx_hal_msp.o"
+"wsn\stm32f1xx_hal_gpio_ex.o"
+"wsn\stm32f1xx_hal_i2c.o"
+"wsn\stm32f1xx_hal.o"
+"wsn\stm32f1xx_hal_rcc.o"
+"wsn\stm32f1xx_hal_rcc_ex.o"
+"wsn\stm32f1xx_hal_gpio.o"
+"wsn\stm32f1xx_hal_dma.o"
+"wsn\stm32f1xx_hal_cortex.o"
+"wsn\stm32f1xx_hal_pwr.o"
+"wsn\stm32f1xx_hal_flash.o"
+"wsn\stm32f1xx_hal_flash_ex.o"
+"wsn\stm32f1xx_hal_exti.o"
+"wsn\stm32f1xx_hal_spi.o"
+"wsn\stm32f1xx_hal_tim.o"
+"wsn\stm32f1xx_hal_tim_ex.o"
+"wsn\system_stm32f1xx.o"
+--strict --scatter "wsn\wsn.sct"
+--summary_stderr --info summarysizes --map --load_addr_map_info --xref --callgraph --symbols
+--info sizes --info totals --info unused --info veneers
+--list "wsn.map" -o wsn\wsn.axf
